@@ -1,0 +1,164 @@
+{
+  "map_info": {
+    "center": [
+      23.98,
+      121.55
+    ],
+    "zoom": 10,
+    "tiles": "OpenStreetMap",
+    "title": "Hualien County Rainfall & Shelters Map"
+  },
+  "shelters": [
+    {
+      "name": "Hualien City Shelter 1",
+      "risk_level": "medium",
+      "elevation": 167.01398033182738,
+      "max_slope": 9.67983561008608,
+      "latitude": 2671715.87086201,
+      "longitude": 256318.70924394226,
+      "icon_color": "orange",
+      "popup_html": "<b>Hualien City Shelter 1</b><br>\n        Risk: medium<br>\n        Elevation: 167m<br>\n        Max Slope: 9.7°"
+    },
+    {
+      "name": "Ji-an Township Shelter 2",
+      "risk_level": "medium",
+      "elevation": 65.43837072185184,
+      "max_slope": 34.097295564859834,
+      "latitude": 2662361.163683437,
+      "longitude": 233796.6305125811,
+      "icon_color": "orange",
+      "popup_html": "<b>Ji-an Township Shelter 2</b><br>\n        Risk: medium<br>\n        Elevation: 65m<br>\n        Max Slope: 34.1°"
+    },
+    {
+      "name": "Shoufeng Township Shelter 3",
+      "risk_level": "low",
+      "elevation": 278.1816822196533,
+      "max_slope": 20.742692948967136,
+      "latitude": 2589995.742610547,
+      "longitude": 289112.4815085592,
+      "icon_color": "blue",
+      "popup_html": "<b>Shoufeng Township Shelter 3</b><br>\n        Risk: low<br>\n        Elevation: 278m<br>\n        Max Slope: 20.7°"
+    },
+    {
+      "name": "Fenglin Town Shelter 4",
+      "risk_level": "medium",
+      "elevation": 269.10848640141364,
+      "max_slope": 15.99085529881075,
+      "latitude": 2598683.787116776,
+      "longitude": 260454.96098653186,
+      "icon_color": "orange",
+      "popup_html": "<b>Fenglin Town Shelter 4</b><br>\n        Risk: medium<br>\n        Elevation: 269m<br>\n        Max Slope: 16.0°"
+    },
+    {
+      "name": "Guangfu Township Shelter 5",
+      "risk_level": "low",
+      "elevation": 494.31092664653187,
+      "max_slope": 6.3935123815999315,
+      "latitude": 2653386.5395603497,
+      "longitude": 262133.97818155555,
+      "icon_color": "blue",
+      "popup_html": "<b>Guangfu Township Shelter 5</b><br>\n        Risk: low<br>\n        Elevation: 494m<br>\n        Max Slope: 6.4°"
+    },
+    {
+      "name": "Fengbin Township Shelter 6",
+      "risk_level": "low",
+      "elevation": 774.2240248059195,
+      "max_slope": 29.251920443493834,
+      "latitude": 2585331.272025717,
+      "longitude": 273030.63624833606,
+      "icon_color": "blue",
+      "popup_html": "<b>Fengbin Township Shelter 6</b><br>\n        Risk: low<br>\n        Elevation: 774m<br>\n        Max Slope: 29.3°"
+    },
+    {
+      "name": "Ruisui Township Shelter 7",
+      "risk_level": "medium",
+      "elevation": 141.5286761335841,
+      "max_slope": 19.855307303338105,
+      "latitude": 2577245.9145376943,
+      "longitude": 251353.2083666975,
+      "icon_color": "orange",
+      "popup_html": "<b>Ruisui Township Shelter 7</b><br>\n        Risk: medium<br>\n        Elevation: 142m<br>\n        Max Slope: 19.9°"
+    },
+    {
+      "name": "Yuli Town Shelter 8",
+      "risk_level": "low",
+      "elevation": 283.7833070670582,
+      "max_slope": 20.602040635334326,
+      "latitude": 2667141.349089756,
+      "longitude": 232115.93416359005,
+      "icon_color": "blue",
+      "popup_html": "<b>Yuli Town Shelter 8</b><br>\n        Risk: low<br>\n        Elevation: 284m<br>\n        Max Slope: 20.6°"
+    },
+    {
+      "name": "Zhuoxi Township Shelter 9",
+      "risk_level": "high",
+      "elevation": 754.6242061731418,
+      "max_slope": 31.844820512829465,
+      "latitude": 2586912.0451446506,
+      "longitude": 268675.2116874894,
+      "icon_color": "red",
+      "popup_html": "<b>Zhuoxi Township Shelter 9</b><br>\n        Risk: high<br>\n        Elevation: 755m<br>\n        Max Slope: 31.8°"
+    },
+    {
+      "name": "Fuli Township Shelter 10",
+      "risk_level": "low",
+      "elevation": 83.92046668290355,
+      "max_slope": 14.759909922897931,
+      "latitude": 2668537.767501554,
+      "longitude": 272212.63770711253,
+      "icon_color": "blue",
+      "popup_html": "<b>Fuli Township Shelter 10</b><br>\n        Risk: low<br>\n        Elevation: 84m<br>\n        Max Slope: 14.8°"
+    },
+    {
+      "name": "Wanrong Township Shelter 11",
+      "risk_level": "high",
+      "elevation": 260.7008822655356,
+      "max_slope": 21.280882494747456,
+      "latitude": 2596480.3913209527,
+      "longitude": 257362.57917864172,
+      "icon_color": "red",
+      "popup_html": "<b>Wanrong Township Shelter 11</b><br>\n        Risk: high<br>\n        Elevation: 261m<br>\n        Max Slope: 21.3°"
+    },
+    {
+      "name": "Xincheng Township Shelter 12",
+      "risk_level": "low",
+      "elevation": 629.183576972493,
+      "max_slope": 10.961470446025173,
+      "latitude": 2655270.144243663,
+      "longitude": 239688.35075768744,
+      "icon_color": "blue",
+      "popup_html": "<b>Xincheng Township Shelter 12</b><br>\n        Risk: low<br>\n        Elevation: 629m<br>\n        Max Slope: 11.0°"
+    },
+    {
+      "name": "Hualien City Shelter 13",
+      "risk_level": "medium",
+      "elevation": 628.4527600144593,
+      "max_slope": 7.221339552022711,
+      "latitude": 2656749.3346094834,
+      "longitude": 230047.31896510342,
+      "icon_color": "orange",
+      "popup_html": "<b>Hualien City Shelter 13</b><br>\n        Risk: medium<br>\n        Elevation: 628m<br>\n        Max Slope: 7.2°"
+    }
+  ],
+  "rainfall_stations": 100,
+  "layers": {
+    "base_map": "OpenStreetMap",
+    "rainfall_circles": true,
+    "rainfall_heatmap": true,
+    "shelter_markers": true,
+    "layer_control": true
+  },
+  "statistics": {
+    "total_shelters": 13,
+    "risk_distribution": {
+      "low": 6,
+      "medium": 5,
+      "high": 2
+    },
+    "shelters_by_risk": {
+      "low": 6,
+      "medium": 5,
+      "high": 2
+    }
+  }
+}
